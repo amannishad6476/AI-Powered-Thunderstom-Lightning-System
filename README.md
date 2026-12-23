@@ -37,7 +37,6 @@ This solution integrates:
 3. **Multi-Parameter Lightning Risk Modeling**: Gradient-boosted ensembles (XGBoost) evaluating thermodynamic instability ($\text{CAPE}$, $\text{CIN}$), Vertically Integrated Liquid ($\text{VIL}$), and Cloud Top Brightness Temperatures ($T_B$).
 4. **Interactive GIS Dashboard**: Dark-mode Leaflet map interface with continuous $-30\text{m}$ to $+120\text{m}$ playback, severe weather alert bulletins (CAP-1.2), and real-time WebSocket telemetry.
 
----
 
 ## 🏗 System Architecture
 
