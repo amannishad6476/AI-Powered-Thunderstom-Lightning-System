@@ -26,7 +26,6 @@ An end-to-end, high-resolution **0–3 hour Spatiotemporal Weather Nowcasting We
   - [Docker Deployment](#docker-deployment)
 - [Meteorological Formulations](#-meteorological-formulations)
 
----
 
 ## 🌦 Project Overview
 
